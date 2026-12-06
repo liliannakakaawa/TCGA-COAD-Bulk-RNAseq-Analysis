@@ -1,0 +1,77 @@
+,patient_id,sample_barcode,sample_type
+05167d53-0b47-4131-bfa4-450b236b9fd5.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3527,TCGA-AA-3527-01A,Primary Tumor
+09f3976d-4e95-41b4-bc0b-27eea3e20bb3.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3489,TCGA-AA-3489-01A,Primary Tumor
+0c5e45df-149d-4667-8154-312c5e6f246b.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3713,TCGA-AA-3713-01A,Primary Tumor
+1192c1a7-ec36-4f8e-bfbd-67071eb044af.rna_seq.augmented_star_gene_counts.tsv,TCGA-A6-2680,TCGA-A6-2680-11A,Solid Tissue Normal
+131e315e-6653-4199-b653-42b81644dad9.rna_seq.augmented_star_gene_counts.tsv,TCGA-A6-2679,TCGA-A6-2679-01A,Primary Tumor
+1a7a23fc-67d0-47d7-a4bf-0acd6ff15836.rna_seq.augmented_star_gene_counts.tsv,TCGA-A6-2683,TCGA-A6-2683-11A,Solid Tissue Normal
+1b192a49-01cb-4459-a7a7-fdebe428f386.rna_seq.augmented_star_gene_counts.tsv,TCGA-A6-2675,TCGA-A6-2675-01A,Primary Tumor
+212e6f9a-015d-47d4-bb40-ee432504970f.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3520,TCGA-AA-3520-11A,Solid Tissue Normal
+26251cd8-7e90-46bb-a025-1328d83c83ee.rna_seq.augmented_star_gene_counts.tsv,TCGA-A6-2680,TCGA-A6-2680-01A,Primary Tumor
+290b89f5-2a44-424b-b77d-a190dcb93e07.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3514,TCGA-AA-3514-01A,Primary Tumor
+2962498a-6b66-4b24-bef2-a409797f9245.rna_seq.augmented_star_gene_counts.tsv,TCGA-A6-5667,TCGA-A6-5667-01A,Primary Tumor
+299f36bd-d9fd-41f5-8a29-3382e147a14f.rna_seq.augmented_star_gene_counts.tsv,TCGA-A6-2683,TCGA-A6-2683-01A,Primary Tumor
+2db6d1af-ff0c-468f-a056-cf278a0bbf7c.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3660,TCGA-AA-3660-11A,Solid Tissue Normal
+3168d3ce-487b-4834-8370-ce8b73fc39ce.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3489,TCGA-AA-3489-11A,Solid Tissue Normal
+3965d9aa-9012-4985-b7ab-14c1bcf5713f.rna_seq.augmented_star_gene_counts.tsv,TCGA-AZ-6605,TCGA-AZ-6605-11A,Solid Tissue Normal
+3e2f2be1-9d8d-4412-92eb-9f3d5c3ea3ef.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3520,TCGA-AA-3520-01A,Primary Tumor
+3fb72cab-7e39-4e1c-8d8c-8ae10b9ce714.rna_seq.augmented_star_gene_counts.tsv,TCGA-AZ-6598,TCGA-AZ-6598-01A,Primary Tumor
+42b88263-95a0-43fb-b7e4-a840df8d4a92.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3663,TCGA-AA-3663-11A,Solid Tissue Normal
+43c9d567-691b-4f12-b083-c6eeeff8e453.rna_seq.augmented_star_gene_counts.tsv,TCGA-A6-2671,TCGA-A6-2671-01A,Primary Tumor
+43f847d6-bb0a-46f0-9193-dabf72330b4f.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3517,TCGA-AA-3517-11A,Solid Tissue Normal
+45b4921e-fce7-41f8-bb63-ed98343ceec8.rna_seq.augmented_star_gene_counts.tsv,TCGA-A6-2685,TCGA-A6-2685-01A,Primary Tumor
+45bb01dd-5506-42f2-9093-3ea378bec587.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3511,TCGA-AA-3511-11A,Solid Tissue Normal
+51b2184b-d837-47df-b157-8759c5fa2101.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3525,TCGA-AA-3525-11A,Solid Tissue Normal
+568a845e-d8a0-47b5-af77-896831524b16.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3697,TCGA-AA-3697-01A,Primary Tumor
+572c3cf7-a0df-40d2-bc64-3fde805c72a7.rna_seq.augmented_star_gene_counts.tsv,TCGA-AZ-6599,TCGA-AZ-6599-11A,Solid Tissue Normal
+57c4a274-647d-4499-a8f8-a79e446ab4a7.rna_seq.augmented_star_gene_counts.tsv,TCGA-AZ-6601,TCGA-AZ-6601-01A,Primary Tumor
+5901ebff-017f-4d0d-be85-dbe959815548.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3496,TCGA-AA-3496-11A,Solid Tissue Normal
+60bc0507-0349-4154-9db4-8d93b3e8bdf5.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3511,TCGA-AA-3511-01A,Primary Tumor
+670152b4-944c-4d41-a9ce-c6c8ad616de0.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3517,TCGA-AA-3517-01A,Primary Tumor
+6a9afc26-1b35-4752-b6c8-cb0bb595e012.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3713,TCGA-AA-3713-11A,Solid Tissue Normal
+6c7a6119-e82e-4fc1-b3ce-cc3c62ce7f7e.rna_seq.augmented_star_gene_counts.tsv,TCGA-F4-6704,TCGA-F4-6704-11A,Solid Tissue Normal
+700c96a6-ac08-452a-b4e5-acda4fe8be23.rna_seq.augmented_star_gene_counts.tsv,TCGA-A6-5662,TCGA-A6-5662-11A,Solid Tissue Normal
+72c16603-1f6c-479c-8cf0-95d499f328be.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3531,TCGA-AA-3531-01A,Primary Tumor
+796775e9-e68a-4fb5-bdc5-d9ce33a981d9.rna_seq.augmented_star_gene_counts.tsv,TCGA-A6-2675,TCGA-A6-2675-11A,Solid Tissue Normal
+798dbd1d-9df6-42ab-8fe9-c48e416b3ec1.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3655,TCGA-AA-3655-01A,Primary Tumor
+7b837bdd-5a59-47f6-a1aa-259142234bd5.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3662,TCGA-AA-3662-01A,Primary Tumor
+7bcfb173-3654-42a1-8664-d0d074e4618c.rna_seq.augmented_star_gene_counts.tsv,TCGA-AZ-6599,TCGA-AZ-6599-01A,Primary Tumor
+7c8246a6-3f2c-42e1-b09f-959cfbf7fd5a.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3518,TCGA-AA-3518-01A,Primary Tumor
+7f9dadec-d447-41be-a192-637ce36467da.rna_seq.augmented_star_gene_counts.tsv,TCGA-AZ-6601,TCGA-AZ-6601-11A,Solid Tissue Normal
+86912ac6-a602-492c-8d84-037c9fd614de.rna_seq.augmented_star_gene_counts.tsv,TCGA-A6-2685,TCGA-A6-2685-11A,Solid Tissue Normal
+871b21df-9338-419b-a2cc-9cf1552f4da2.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3531,TCGA-AA-3531-11A,Solid Tissue Normal
+88a33f23-72a0-439b-afc7-2623c58eb1ab.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3660,TCGA-AA-3660-01A,Primary Tumor
+8aaaa253-87d2-4292-aeb2-1b207b71abef.rna_seq.augmented_star_gene_counts.tsv,TCGA-F4-6704,TCGA-F4-6704-01A,Primary Tumor
+8f1213be-da41-4cd6-97b2-f9fce1ea00ff.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3516,TCGA-AA-3516-01A,Primary Tumor
+9ef8ac96-eaba-447f-ac45-aa44f2182c50.rna_seq.augmented_star_gene_counts.tsv,TCGA-AZ-6600,TCGA-AZ-6600-01A,Primary Tumor
+9f5f50f9-3524-4767-94d3-d89dca19f7ca.rna_seq.augmented_star_gene_counts.tsv,TCGA-A6-2686,TCGA-A6-2686-01A,Primary Tumor
+a0f02bbb-02ca-4da7-b35f-648ec72cc65c.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3534,TCGA-AA-3534-11A,Solid Tissue Normal
+a8e85cdd-3770-40a0-837e-6962ec12fcf0.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3525,TCGA-AA-3525-01A,Primary Tumor
+afdac76a-b30c-4fc9-acfc-3c4c76828d12.rna_seq.augmented_star_gene_counts.tsv,TCGA-A6-2678,TCGA-A6-2678-11A,Solid Tissue Normal
+b12ce56d-b73f-4a80-8d53-08fc1ac97ccb.rna_seq.augmented_star_gene_counts.tsv,TCGA-AZ-6598,TCGA-AZ-6598-11A,Solid Tissue Normal
+b3e4282d-55bf-43ab-a9af-9e4ec31240ed.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3514,TCGA-AA-3514-11A,Solid Tissue Normal
+b71da73b-05c2-49e1-85b8-d93980ffe15d.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3712,TCGA-AA-3712-01A,Primary Tumor
+ba6ae99d-73a8-48a5-b038-749434ae2f11.rna_seq.augmented_star_gene_counts.tsv,TCGA-A6-2686,TCGA-A6-2686-11A,Solid Tissue Normal
+bd612ef1-6169-4a4c-8d9d-c45075f6d259.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3527,TCGA-AA-3527-11A,Solid Tissue Normal
+be10ae89-8bc1-4ef3-aae2-8e49379d8649.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3516,TCGA-AA-3516-11A,Solid Tissue Normal
+bf312cd5-e251-4d63-95b5-c379b3ef5ded.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3663,TCGA-AA-3663-01A,Primary Tumor
+c0529681-133f-47a6-bb6d-cd10c738524b.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3655,TCGA-AA-3655-11A,Solid Tissue Normal
+c277dab0-361f-4aa6-96b1-522a6e556ae1.rna_seq.augmented_star_gene_counts.tsv,TCGA-AZ-6605,TCGA-AZ-6605-01A,Primary Tumor
+c4464d1a-4513-44af-a555-68cd0ca584b1.rna_seq.augmented_star_gene_counts.tsv,TCGA-AZ-6603,TCGA-AZ-6603-11A,Solid Tissue Normal
+c69a9c54-79cd-45d2-b6ba-68b6a1ac0afc.rna_seq.augmented_star_gene_counts.tsv,TCGA-A6-2671,TCGA-A6-2671-11A,Solid Tissue Normal
+cb6e4e0c-6f89-4ea5-a89d-1b0da8cf7fac.rna_seq.augmented_star_gene_counts.tsv,TCGA-A6-2678,TCGA-A6-2678-01A,Primary Tumor
+ce41f5d1-6e6d-4fc8-b8ed-a9479bcc8add.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3534,TCGA-AA-3534-01A,Primary Tumor
+d25af392-21ad-4aa6-8669-34656bf71af5.rna_seq.augmented_star_gene_counts.tsv,TCGA-A6-2682,TCGA-A6-2682-01A,Primary Tumor
+d7319fc1-a636-4786-a026-14e248976391.rna_seq.augmented_star_gene_counts.tsv,TCGA-A6-5667,TCGA-A6-5667-11A,Solid Tissue Normal
+da8c5a43-b0e1-4bef-a6f8-2da7c7be0474.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3522,TCGA-AA-3522-11A,Solid Tissue Normal
+dd2b52ba-d990-4d04-b070-c385de438ba8.rna_seq.augmented_star_gene_counts.tsv,TCGA-A6-2682,TCGA-A6-2682-11A,Solid Tissue Normal
+ddc4c764-f1da-46db-89d9-8ad7e253a09f.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3712,TCGA-AA-3712-11A,Solid Tissue Normal
+de2e0c63-0c2d-43af-a006-7d84557a1c3c.rna_seq.augmented_star_gene_counts.tsv,TCGA-AZ-6603,TCGA-AZ-6603-01A,Primary Tumor
+e43b6eca-df42-4a5a-ba4f-48c8a2eb1df5.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3518,TCGA-AA-3518-11A,Solid Tissue Normal
+e563c3cd-6f05-4ab0-9579-90686b7561e8.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3697,TCGA-AA-3697-11A,Solid Tissue Normal
+e59f49c0-d7ce-44c3-9590-9b65128d7f8b.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3522,TCGA-AA-3522-01A,Primary Tumor
+ed61dd33-6f80-4998-a0fb-82498e123505.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3662,TCGA-AA-3662-11A,Solid Tissue Normal
+f14f75eb-ca4e-4503-9da9-75981dbd3a2e.rna_seq.augmented_star_gene_counts.tsv,TCGA-A6-2679,TCGA-A6-2679-11A,Solid Tissue Normal
+f4cfbfdb-3861-4731-92d8-74e66a7ae5a7.rna_seq.augmented_star_gene_counts.tsv,TCGA-A6-5662,TCGA-A6-5662-01A,Primary Tumor
+f7ad7113-a575-4dfd-9eea-b1e4ba7b3e78.rna_seq.augmented_star_gene_counts.tsv,TCGA-AA-3496,TCGA-AA-3496-01A,Primary Tumor
+fb58609f-7727-402d-ba81-e42a99acff6c.rna_seq.augmented_star_gene_counts.tsv,TCGA-AZ-6600,TCGA-AZ-6600-11A,Solid Tissue Normal
