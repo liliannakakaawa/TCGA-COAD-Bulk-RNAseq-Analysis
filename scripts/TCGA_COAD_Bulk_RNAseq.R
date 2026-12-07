@@ -9,7 +9,6 @@
 getwd()
 # check contents of the current working directory
 list.files()
-setwd("C:/Users/DELL/OneDrive/Documents/Cancer_Drug_AI_Discovery/Project_1_TCGA_COAD_Bulk_RNAseq")
 getwd()
 # check project files
 list.files()
