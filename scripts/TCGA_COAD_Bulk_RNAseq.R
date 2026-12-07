@@ -150,25 +150,25 @@ head(sig_genes, 10)
 
 write.csv(
   res_df,
-  "DEG_all_genes.csv",
+  "results/DEG_all_genes.csv",
   row.names = TRUE
 )
 
 write.csv(
   sig_genes,
-  "DEG_significant_genes.csv",
+  "results/DEG_significant_genes.csv",
   row.names = TRUE
 )
 
 write.csv(
   upregulated,
-  "DEG_upregulated.csv",
+  "results/DEG_upregulated.csv",
   row.names = TRUE
 )
 
 write.csv(
   downregulated,
-  "DEG_downregulated.csv",
+  "results/DEG_downregulated.csv",
   row.names = TRUE
 )
 # LOAD HUMAN GENE ANNOTATION DATABASE
@@ -239,10 +239,10 @@ nrow(downregulated)
 
 # 21. EXPORT ANNOTATED RESULTS
 
-write.csv(res_df, "DEG_all_genes_annotated.csv", row.names = TRUE)
-write.csv(sig_genes, "DEG_significant_annotated.csv", row.names = TRUE)
-write.csv(upregulated, "DEG_upregulated_annotated.csv", row.names = TRUE)
-write.csv(downregulated, "DEG_downregulated_annotated.csv", row.names = TRUE)
+write.csv(res_df, "results/DEG_all_genes_annotated.csv", row.names = TRUE)
+write.csv(sig_genes, "results/DEG_significant_annotated.csv", row.names = TRUE)
+write.csv(upregulated, "results/DEG_upregulated_annotated.csv", row.names = TRUE)
+write.csv(downregulated, "results/DEG_downregulated_annotated.csv", row.names = TRUE)
 
 # 22. VOLCANO PLOT
 # Create a significance category for each gene
