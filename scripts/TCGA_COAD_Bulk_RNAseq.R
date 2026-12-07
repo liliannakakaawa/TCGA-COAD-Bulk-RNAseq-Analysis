@@ -305,7 +305,7 @@ volcano_plot <- ggplot(
   theme_minimal()
 
 ggsave(
-  "volcano_plot.png",
+  "results/volcano_plot.png",
   plot = volcano_plot,
   width = 9,
   height = 7,
